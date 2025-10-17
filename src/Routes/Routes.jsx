@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router";
 import PNF from "../pages/PNF.jsx";
 import Root from "../components/Roots/Root.jsx";
 import Home from "../components/Home/Home.jsx";
+import Apps from "../components/Apps/Apps.jsx";
 
 
 
@@ -14,8 +15,14 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
+                loader: () => fetch('./data.json'),
                 path: "/",
                 Component: Home,
+            },
+            {
+                path: '/apps',
+                loader: () => fetch('./data.json'),
+                Component: Apps
             }
         ]
     },
