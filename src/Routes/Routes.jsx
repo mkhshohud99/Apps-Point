@@ -3,6 +3,7 @@ import PNF from "../pages/PNF.jsx";
 import Root from "../components/Roots/Root.jsx";
 import Home from "../components/Home/Home.jsx";
 import Apps from "../components/Apps/Apps.jsx";
+import Details from "../components/App/Details.jsx";
 
 
 
@@ -23,6 +24,11 @@ export const router = createBrowserRouter([
                 path: '/apps',
                 loader: () => fetch('./data.json'),
                 Component: Apps
+            },
+            {
+                path: '/details/:id',
+                loader: () => fetch('./data.json'),
+                Component: Details,
             }
         ]
     },
