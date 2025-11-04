@@ -21,7 +21,7 @@ const Item = ({ singleItem }) => {
                     <div className="card-body p-0">
                         <p className='text-lg my-5'>{title}</p>
                         <div className="card-actions justify-between">
-                            <div className="btn bg-[#ebe6e6] text-green-500 p-2"><img className='h-[20px] w-[20px]' src={downlode} alt="" srcset="" />{formatNumber(downloads)}</div>
+                            <div className="btn bg-[#ebe6e6] text-green-500 p-2"><img className='h-[20px] w-[20px]' src={downlode} alt="" />{formatNumber(downloads)}</div>
                             <div className="btn bg-[#ebe6e6] text-yellow-700 p-2"><img className='h-[20px] w-[20px]' src={ratting} alt="" />{ratingAvg}</div>
                         </div>
                     </div>

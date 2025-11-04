@@ -12,11 +12,11 @@ const Banner = () => {
                 <p className='px-50 text-[#627382] my-5'>At APPS Point, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.?Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
             </div>
             <div className='flex justify-center items-center gap-10 my-5'>
-                <button className='btn flex gap-2 items-center justify-center py-7 rounded-xl px-3'><img src={logo1} alt="" srcset="" />Google Play</button>
-                <button className='btn flex gap-2 items-center justify-center py-7 rounded-xl px-3'><img src={logo2} alt="" srcset="" />Apps Store</button>
+                <button className='btn flex gap-2 items-center justify-center py-7 rounded-xl px-3'><img src={logo1} alt="" />Google Play</button>
+                <button className='btn flex gap-2 items-center justify-center py-7 rounded-xl px-3'><img src={logo2} alt=""  />Apps Store</button>
             </div>
             <div className='mt-5'>
-                <img className='mx-auto px-50' src={banner} alt="" srcset="" />
+                <img className='mx-auto px-50' src={banner} alt=""  />
             </div>
             <div className='bg-linear-to-bl from-[#632EE3] to-[#9f62f2] pt-30 pb-10'>
                 <h2 className='text-3xl font-bold'>Trusted by Millions, Built for You</h2>

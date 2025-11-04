@@ -25,7 +25,7 @@ const Navbar = () => {
                         {links}
                     </ul>
                 </div>
-                <Link to={'/'}><a className="btn btn-ghost text-xl flex flex-row gap-0 mx-3"><img className='h-15 w-20' src={logo} alt="" /><span className='text-[#8154e9] font-bold w-full'>APPS POINT</span></a></Link>
+                <Link to={'/'} className="btn btn-ghost text-xl flex flex-row gap-0 mx-3"><img className='h-15 w-20' src={logo} alt="" /><span className='text-[#8154e9] font-bold w-full'>APPS POINT</span></Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
@@ -33,7 +33,7 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <NavLink to='https://github.com/mkhshohud99'><a className="btn bg-[#8154e9]"><img className='h-[20px] w-[20px]' src={github} alt="" srcset="" />Contribute</a></NavLink>
+                <NavLink to='https://github.com/mkhshohud99' className="btn bg-[#8154e9]"><img className='h-[20px] w-[20px]' src={github} alt=""  />Contribute</NavLink>
             </div>
         </div>
     );
