@@ -1,26 +1,25 @@
-const getStoredDB = () =>{
-    const storedAppSTR = localStorage.getItem("installed")
+const getStoredDB = () => {
+    const storedAppSTR = localStorage.getItem("installed");
 
-    if(storedAppSTR){
-        const storedAppData = JSON.parse(storedAppSTR)
-        return storedAppData;
+    if (storedAppSTR) {
+        return JSON.parse(storedAppSTR);
     }
-    else{
-        [];
+    else {
+        return [];   // <-- return empty array
     }
-
 }
-const addToDB = (id) =>{
-
+const addToDB = (id) => {
     const storedAppData = getStoredDB();
 
-    if(storedAppData.includes(id)){
-        alert("Already Exist")
+    if (storedAppData.includes(id)) {
+        alert("Already Exist");
     }
-
-    else{
+    else {
         storedAppData.push(id);
-        console.log(storedAppData);
-    }
 
+        localStorage.setItem("installed", JSON.stringify(storedAppData));
+        alert("Vai Add koira disi")
+    }
 }
+
+export { addToDB, getStoredDB };

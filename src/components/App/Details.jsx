@@ -5,6 +5,7 @@ import review from '../../assets/icon-review.png';
 import { useLoaderData, useParams } from 'react-router';
 import { formatNumber } from '../../../public/numberFormet';
 import { BarChart, YAxis } from 'recharts';
+import { addToDB } from '../utility/addToDB';
 
 const Details = () => {
     const { id } = useParams();
@@ -12,6 +13,13 @@ const Details = () => {
     const data = useLoaderData();
     const selectedId = data.find(item => item.id === numberId);
     console.log(selectedId);
+
+    const handleInstall = id =>{
+        addToDB(id)
+    }
+
+
+
     const { image, title, ratingAvg, downloads, description, companyName, reviews } = selectedId;
     return (
         <div>
@@ -36,7 +44,7 @@ const Details = () => {
                         </div>
                     </div>
                     <div className="card-actions justify-start">
-                        <button className="btn btn-primary">Installation</button>
+                        <button onClick={()=>handleInstall(id)} className="btn btn-primary">Installation</button>
                     </div>
                 </div>
 
